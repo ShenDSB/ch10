@@ -39,6 +39,12 @@ public class Fraction{
 		return denominator;
 	}
 	
+	public double toDouble(){
+		double n = numerator;
+		double d = denominator;
+		return n/d;
+	}
+	
 	public static int GCF_fr (Fraction c){
 		int a = c.getNum();
 		int b = c.getDenum();
